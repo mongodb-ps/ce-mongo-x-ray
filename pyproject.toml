@@ -48,7 +48,7 @@ dev = [
   "macholib==1.16.4",
   "altgraph==0.17.5",
   "playwright==1.66.0",
-  "types-Markdown==3.11.4.20261206",
+  "types-Markdown==3.11.4.20261217",
 ]
 [project.urls]
 Homepage = "https://github.com/mongodb-ps/ce-mongo-x-ray"
